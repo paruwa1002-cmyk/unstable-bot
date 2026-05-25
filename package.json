@@ -1,0 +1,13 @@
+{
+  "name": "unstabled-bot",
+  "version": "1.0.0",
+  "description": "Discord bot with tickets, welcome/leave messages, YouTube alerts, and clan commands.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "ticketCategoryId": "1508149436101038160",
+  "ticketPanelChannelId": "1508150952182546544",
+  "ticketStaffRoleId": "1508144564362543105",
+  "welcomeChannelId": "1508149840549249094",
+  "leaveChannelId": "1508150062163951726",
+  "addCommandChannelId": "1489205556215418941",
+  "defaultClanRoleId": "1508149672903053492",
+  "youtubeChannelId": "UCUWzLO_wYYsjzMm7Wb7PgXw",
+  "youtubeNotifyChannelId": "1508150170993557635",
+  "youtubeMentionRoleId": "",
+  "youtubeCheckEveryMinutes": 1,
+  "embedColor": "#000000",
+  "ticketPanelTitle": "```🎟️ Unstabled gang × TICKETS```",
+  "ticketPanelDescription": "📩 × To create a ticket, choose one of the available categories.",
+  "welcomeMessage": "Welcome {user} to **{server}**!",
+  "leaveMessage": "**{userTag}** left the server. See you next time!",
+  "ticketPanelFooterText": "© 2026 Unstabled gang × TICKETS",
+  "ticketPanelButtonLabel": "Open Ticket",
+  "ticketPanelThumbnailUrl": "",
+  "ticketPanelSelectPlaceholder": "Choose ticket category",
+  "ticketCategories": [
+    {
+      "label": "Application",
+      "value": "application",
+      "description": "Create an application ticket.",
+      "channelPrefix": "application"
+    },
+    {
+      "label": "Help",
+      "value": "help",
+      "description": "Create a help ticket.",
+      "channelPrefix": "help"
+    }
+  ],
+  "youtubeEmbedColor": "#ff0033"
+}
